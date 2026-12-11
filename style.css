@@ -11,10 +11,12 @@
 body {
     font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
     color: var(--text-main);
+    overflow-x: hidden;
 }
 
 html {
     scroll-behavior: smooth;
+    overflow-x: hidden;
 }
 
 section {
@@ -34,7 +36,7 @@ section {
 }
 
 .bg-cream-nav {
-    background-color: rgba(250, 248, 244, 0.92);
+    background-color: rgba(250, 248, 244, 0.94);
     backdrop-filter: blur(12px);
 }
 
@@ -68,10 +70,19 @@ section {
 
 .eyebrow-label {
     color: var(--forest-primary);
-    font-size: 0.75rem;
+    font-size: 0.72rem;
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
+}
+
+/* Tipografi Hero Responsif */
+.hero-title {
+    font-size: clamp(2rem, 4.5vw, 3.35rem);
+}
+
+.stat-label {
+    font-size: 0.7rem;
 }
 
 /* Animasi Scroll Reveal */
@@ -152,7 +163,8 @@ section {
 
 /* Mockup HP Interaktif */
 .phone-wrapper {
-    max-width: 325px;
+    max-width: 315px;
+    width: 100%;
 }
 
 .phone-glow {
@@ -164,8 +176,8 @@ section {
 }
 
 .phone-frame {
-    border: 10px solid #1b2420;
-    border-radius: 36px;
+    border: 9px solid #1b2420;
+    border-radius: 34px;
     overflow: hidden;
     z-index: 1;
 }
@@ -184,15 +196,15 @@ section {
 }
 
 .phone-notch {
-    width: 90px;
-    height: 14px;
+    width: 86px;
+    height: 13px;
     background-color: #1b2420;
     border-bottom-left-radius: 10px;
     border-bottom-right-radius: 10px;
 }
 
 .phone-screen-body {
-    height: 395px;
+    height: 390px;
     display: flex;
     flex-direction: column;
     overflow: hidden;
@@ -293,10 +305,12 @@ section {
     pointer-events: none;
 }
 
-/* Tab Peran */
+/* Tab Peran Responsif */
 .role-tab {
     color: var(--text-muted);
     border: none;
+    font-size: 0.88rem;
+    white-space: nowrap;
     transition: all 0.2s ease;
 }
 
@@ -332,6 +346,8 @@ section {
 }
 
 .tech-pill {
+    white-space: normal;
+    line-height: 1.4;
     transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
 }
 
@@ -341,7 +357,7 @@ section {
     background-color: var(--forest-subtle) !important;
 }
 
-/* CTA Box & Perbaikan Badge Transparan */
+/* CTA Box */
 .cta-box {
     background: linear-gradient(135deg, var(--forest-dark) 0%, var(--forest-primary) 100%);
 }
@@ -360,4 +376,35 @@ section {
     background-color: rgba(255, 255, 255, 0.14);
     border: 1px solid rgba(255, 255, 255, 0.22);
     color: #ffffff;
+}
+
+/* Penyesuaian Layar HP Kecil (< 576px) */
+@media (max-width: 575.98px) {
+    .eyebrow-label {
+        font-size: 0.65rem;
+        letter-spacing: 0.05em;
+    }
+
+    .role-tab {
+        font-size: 0.78rem;
+        padding-left: 0.65rem !important;
+        padding-right: 0.65rem !important;
+    }
+
+    .phone-wrapper {
+        max-width: 285px;
+    }
+
+    .phone-frame {
+        border-width: 8px;
+        border-radius: 30px;
+    }
+
+    .phone-screen-body {
+        height: 375px;
+    }
+
+    .tech-pill {
+        font-size: 0.72rem;
+    }
 }

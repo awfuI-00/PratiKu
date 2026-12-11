@@ -18,7 +18,7 @@
         <nav id="mainNavbar" class="navbar navbar-expand-md navbar-light bg-cream-nav border-bottom">
             <div class="container">
                 <a class="navbar-brand d-flex align-items-center fw-extrabold text-dark-forest" href="#beranda">
-                    <svg width="36" height="36" viewBox="0 0 108 108" class="rounded-3 me-2 shadow-sm" xmlns="http://www.w3.org/2000/svg">
+                    <svg width="34" height="34" viewBox="0 0 108 108" class="rounded-3 me-2 shadow-sm" xmlns="http://www.w3.org/2000/svg">
                         <rect width="108" height="108" fill="#0F5C56"/>
                         <path fill="#176A63" d="M0,36h108v1H0zM0,72h108v1H0zM36,0h1v108h-1zM72,0h1v108h-1z"/>
                         <path fill="#FAF8F4" d="M34,27h40a4,4 0 0 1 4,4v46a4,4 0 0 1 -4,4H34a2,2 0 0 1 -2,-2V29a2,2 0 0 1 2,-2z"/>
@@ -29,37 +29,47 @@
                     <span>PraktiKu</span>
                 </a>
 
-                <ul class="navbar-nav flex-row align-items-center gap-3 ms-auto">
-                    <li class="nav-item d-none d-md-block"><a class="nav-link" href="#sdg4">SDG 4</a></li>
-                    <li class="nav-item d-none d-md-block"><a class="nav-link" href="#peran">Peran</a></li>
-                    <li class="nav-item d-none d-md-block"><a class="nav-link" href="#fitur">Fitur</a></li>
-                    <li class="nav-item d-none d-md-block"><a class="nav-link" href="#teknologi">Teknologi</a></li>
-                    <li class="nav-item d-none d-md-block"><a class="nav-link" href="#tim">Tim</a></li>
-                    <li class="nav-item"><a class="btn btn-forest fw-semibold px-4 rounded-pill shadow-sm" href="#unduh">Unduh</a></li>
-                </ul>
+                <!-- Tombol Hamburger Mobile + Tombol Unduh Cepat -->
+                <div class="d-flex align-items-center gap-2 d-md-none">
+                    <a class="btn btn-forest btn-sm fw-semibold px-3 rounded-pill" href="#unduh">Unduh</a>
+                    <button class="navbar-toggler border-0 p-1 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav align-items-md-center gap-2 gap-md-3 ms-auto pt-3 pt-md-0">
+                        <li class="nav-item"><a class="nav-link" href="#sdg4">SDG 4</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#peran">Peran</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#fitur">Fitur</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#teknologi">Teknologi</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#tim">Tim</a></li>
+                        <li class="nav-item d-none d-md-block"><a class="btn btn-forest fw-semibold px-4 rounded-pill shadow-sm" href="#unduh">Unduh</a></li>
+                    </ul>
+                </div>
             </div>
         </nav>
     </header>
 
     <main>
-        <section id="beranda" class="hero-grid-bg border-bottom py-5 overflow-hidden">
-            <div class="container py-lg-4">
-                <div class="row align-items-center g-5">
+        <section id="beranda" class="hero-grid-bg border-bottom py-4 py-md-5 overflow-hidden">
+            <div class="container py-2 py-lg-4">
+                <div class="row align-items-center g-4 g-lg-5">
                     <div class="col-lg-7 text-center text-lg-start reveal-up">
                         <div class="d-inline-flex align-items-center gap-2 bg-white border rounded-pill px-3 py-1 mb-3 shadow-xs">
                             <span class="badge bg-gold text-dark rounded-pill">v1.0</span>
                             <span class="eyebrow-label mb-0">LOGBOOK PRAKTIKUM KAMPUS • SDG 4</span>
                         </div>
 
-                        <h1 class="display-4 fw-extrabold text-dark-forest lh-sm mb-3">
+                        <h1 class="hero-title fw-extrabold text-dark-forest lh-sm mb-3">
                             Kelola Praktikum Kampus Lebih <span class="highlight-underline">Tertib & Terukur.</span>
                         </h1>
 
-                        <p class="lead text-muted-forest mb-4">
+                        <p class="lead text-muted-forest mb-4 fs-6 fs-md-5">
                             Tinggalkan presensi kertas dan laporan tercecer di chat. PraktiKu menyatukan kode presensi 4 digit, pengumpulan tautan laporan, rubrik penilaian transparan, hingga ekspor rekap Excel otomatis.
                         </p>
 
-                        <div class="d-flex justify-content-center justify-content-lg-start gap-3 flex-wrap mb-4">
+                        <div class="d-grid d-sm-flex justify-content-sm-center justify-content-lg-start gap-2 gap-sm-3 mb-4">
                             <a href="#unduh" class="btn btn-forest btn-lg px-4 rounded-pill shadow">
                                 <i class="bi bi-android2 me-2"></i>Download APK
                             </a>
@@ -68,23 +78,23 @@
                             </a>
                         </div>
 
-                        <div class="row g-3 text-start mt-2 mx-auto mx-lg-0" style="max-width: 540px;">
+                        <div class="row g-2 g-sm-3 text-start mt-2 mx-auto mx-lg-0" style="max-width: 540px;">
                             <div class="col-4">
-                                <div class="bg-white border rounded-4 p-3 text-center shadow-xs stat-card">
-                                    <div class="fw-extrabold text-forest fs-5">6 Digit</div>
-                                    <div class="text-muted-forest" style="font-size: 0.72rem;">Kode Gabung Kelas</div>
+                                <div class="bg-white border rounded-4 p-2 p-sm-3 text-center shadow-xs stat-card h-100">
+                                    <div class="fw-extrabold text-forest fs-6 fs-sm-5">6 Digit</div>
+                                    <div class="text-muted-forest stat-label">Kode Gabung</div>
                                 </div>
                             </div>
                             <div class="col-4">
-                                <div class="bg-white border rounded-4 p-3 text-center shadow-xs stat-card">
-                                    <div class="fw-extrabold text-forest fs-5">4 Digit</div>
-                                    <div class="text-muted-forest" style="font-size: 0.72rem;">Presensi Berwaktu</div>
+                                <div class="bg-white border rounded-4 p-2 p-sm-3 text-center shadow-xs stat-card h-100">
+                                    <div class="fw-extrabold text-forest fs-6 fs-sm-5">4 Digit</div>
+                                    <div class="text-muted-forest stat-label">Presensi Aktif</div>
                                 </div>
                             </div>
                             <div class="col-4">
-                                <div class="bg-white border rounded-4 p-3 text-center shadow-xs stat-card">
-                                    <div class="fw-extrabold text-forest fs-5">.XLSX</div>
-                                    <div class="text-muted-forest" style="font-size: 0.72rem;">Rekap Otomatis</div>
+                                <div class="bg-white border rounded-4 p-2 p-sm-3 text-center shadow-xs stat-card h-100">
+                                    <div class="fw-extrabold text-forest fs-6 fs-sm-5">.XLSX</div>
+                                    <div class="text-muted-forest stat-label">Rekap Excel</div>
                                 </div>
                             </div>
                         </div>
@@ -110,7 +120,7 @@
                             </div>
                             <div class="text-center mt-3">
                                 <span class="badge bg-white text-muted-forest border rounded-pill px-3 py-2 shadow-xs">
-                                    <i class="bi bi-hand-index-thumb text-forest me-1"></i> Klik tab di layar HP untuk simulasi interaktif
+                                    <i class="bi bi-hand-index-thumb text-forest me-1"></i> Klik tab di layar HP untuk simulasi
                                 </span>
                             </div>
                         </div>
@@ -120,13 +130,13 @@
         </section>
 
         <section id="sdg4" class="py-5 bg-white border-bottom">
-            <div class="container py-3 reveal-up">
+            <div class="container py-2 py-md-3 reveal-up">
                 <div class="row align-items-stretch g-4">
                     <div class="col-lg-4">
                         <div class="sdg-card text-white rounded-4 p-4 p-md-5 shadow-sm position-relative overflow-hidden h-100 d-flex flex-column justify-content-between">
                             <div class="sdg-watermark">4</div>
                             <div class="d-flex align-items-center gap-3 mb-3 position-relative">
-                                <span class="display-3 fw-extrabold lh-1">4</span>
+                                <span class="display-4 display-md-3 fw-extrabold lh-1">4</span>
                                 <div>
                                     <span class="text-uppercase fw-bold small d-block opacity-75">Sustainable Development Goals</span>
                                     <h4 class="fw-bold mb-0">Quality Education</h4>
@@ -144,21 +154,21 @@
                         </div>
                         <div class="row g-3 flex-grow-1">
                             <div class="col-md-4">
-                                <div class="app-card bg-cream rounded-4 p-4 h-100">
+                                <div class="app-card bg-cream rounded-4 p-3 p-md-4 h-100">
                                     <span class="badge bg-danger mb-2">Target 4.3</span>
                                     <h6 class="fw-bold text-dark-forest">Pendidikan Tinggi Bermutu</h6>
                                     <p class="text-muted-forest small mb-0">Menjamin akses dan tata kelola pelaksanaan praktikum perguruan tinggi yang terstandar.</p>
                                 </div>
                             </div>
                             <div class="col-md-4">
-                                <div class="app-card bg-cream rounded-4 p-4 h-100">
+                                <div class="app-card bg-cream rounded-4 p-3 p-md-4 h-100">
                                     <span class="badge bg-danger mb-2">Target 4.4</span>
                                     <h6 class="fw-bold text-dark-forest">Keterampilan Teknis & Digital</h6>
                                     <p class="text-muted-forest small mb-0">Rubrik penilaian terukur per kriteria membantu mahasiswa mengasah kompetensi siap kerja.</p>
                                 </div>
                             </div>
                             <div class="col-md-4">
-                                <div class="app-card bg-cream rounded-4 p-4 h-100">
+                                <div class="app-card bg-cream rounded-4 p-3 p-md-4 h-100">
                                     <span class="badge bg-danger mb-2">Target 4.a</span>
                                     <h6 class="fw-bold text-dark-forest">Fasilitas Belajar Tertib</h6>
                                     <p class="text-muted-forest small mb-0">Lingkungan pencatatan kegiatan praktikum yang rapi, terdokumentasi, dan bebas tercecer.</p>
@@ -171,7 +181,7 @@
         </section>
 
         <section id="peran" class="py-5 bg-cream border-bottom">
-            <div class="container py-3 reveal-up">
+            <div class="container py-2 py-md-3 reveal-up">
                 <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end mb-4 gap-3">
                     <div>
                         <span class="eyebrow-label d-block mb-1">ALUR KERJA DINAMIS PER KELAS</span>
@@ -180,39 +190,39 @@
                             Status asisten ditetapkan <strong>per kelas</strong>, bukan per akun. Pilih peran untuk melihat skenario penggunaan:
                         </p>
                     </div>
-                    <div>
-                        <div class="btn-group bg-white p-1 rounded-pill border shadow-xs" role="group">
-                            <button type="button" class="btn rounded-pill px-4 fw-semibold role-tab active" data-role="dosen">
+                    <!-- Tab Peran Responsif di Mobile -->
+                    <div class="w-100 w-lg-auto">
+                        <div class="role-switcher bg-white p-1 rounded-pill border shadow-xs d-flex justify-content-between" role="group">
+                            <button type="button" class="btn rounded-pill px-3 px-sm-4 fw-semibold role-tab flex-fill active" data-role="dosen">
                                 <i class="bi bi-person-workspace me-1"></i> Dosen
                             </button>
-                            <button type="button" class="btn rounded-pill px-4 fw-semibold role-tab" data-role="asisten">
+                            <button type="button" class="btn rounded-pill px-3 px-sm-4 fw-semibold role-tab flex-fill" data-role="asisten">
                                 <i class="bi bi-person-badge me-1"></i> Asisten
                             </button>
-                            <button type="button" class="btn rounded-pill px-4 fw-semibold role-tab" data-role="mahasiswa">
+                            <button type="button" class="btn rounded-pill px-3 px-sm-4 fw-semibold role-tab flex-fill" data-role="mahasiswa">
                                 <i class="bi bi-people me-1"></i> Mahasiswa
                             </button>
                         </div>
                     </div>
                 </div>
 
-                <!-- Lebar penuh mengikuti container agar sejajar rapi -->
-                <div id="role-detail-box" class="bg-white border rounded-4 p-4 p-md-5 shadow-xs"></div>
+                <div id="role-detail-box" class="bg-white border rounded-4 p-3 p-sm-4 p-md-5 shadow-xs"></div>
             </div>
         </section>
 
         <section id="fitur" class="py-5 bg-white border-bottom">
-            <div class="container py-3 reveal-up">
-                <div class="text-center mb-5">
+            <div class="container py-2 py-md-3 reveal-up">
+                <div class="text-center mb-4 mb-md-5">
                     <span class="eyebrow-label d-block mb-1">MENU FITUR APLIKASI</span>
                     <h2 class="fw-bold text-dark-forest">Fitur Utama PraktiKu</h2>
                     <p class="text-muted-forest">Dirancang untuk memangkas proses administratif praktikum dari awal hingga akhir semester</p>
                 </div>
-                <div id="fitur-list" class="row g-4"></div>
+                <div id="fitur-list" class="row g-3 g-md-4"></div>
             </div>
         </section>
 
         <section id="teknologi" class="py-5 bg-cream border-bottom">
-            <div class="container py-3 reveal-up">
+            <div class="container py-2 py-md-3 reveal-up">
                 <div class="bg-white border rounded-4 p-4 p-md-5 shadow-xs text-center">
                     <span class="eyebrow-label d-block mb-1">ARSITEKTUR & STACK</span>
                     <h2 class="fw-bold text-dark-forest">Teknologi di Balik PraktiKu</h2>
@@ -223,23 +233,23 @@
         </section>
 
         <section id="tim" class="py-5 bg-white border-bottom">
-            <div class="container py-3 reveal-up">
-                <div class="text-center mb-5">
+            <div class="container py-2 py-md-3 reveal-up">
+                <div class="text-center mb-4 mb-md-5">
                     <span class="eyebrow-label d-block mb-1">KREDIT PENGEMBANGAN</span>
                     <h2 class="fw-bold text-dark-forest">Tim Pengembang</h2>
                     <p class="text-muted-forest">Kolaborasi tim P1 – P4 pada proyek UAS Pemrograman Mobile</p>
                 </div>
-                <div id="tim-list" class="row g-4"></div>
+                <div id="tim-list" class="row g-3 g-md-4"></div>
             </div>
         </section>
 
         <section id="unduh" class="py-5 bg-cream">
-            <div class="container py-3 reveal-up">
-                <div class="cta-box text-white rounded-4 p-5 text-center shadow position-relative overflow-hidden">
+            <div class="container py-2 py-md-3 reveal-up">
+                <div class="cta-box text-white rounded-4 p-4 p-md-5 text-center shadow position-relative overflow-hidden">
                     <div class="cta-pattern"></div>
                     <div class="position-relative">
                         <div class="d-inline-flex align-items-center justify-content-center mb-3">
-                            <svg width="64" height="64" viewBox="0 0 108 108" class="rounded-4 shadow" xmlns="http://www.w3.org/2000/svg">
+                            <svg width="60" height="60" viewBox="0 0 108 108" class="rounded-4 shadow" xmlns="http://www.w3.org/2000/svg">
                                 <rect width="108" height="108" fill="#0F5C56"/>
                                 <path fill="#176A63" d="M0,36h108v1H0zM0,72h108v1H0zM36,0h1v108h-1zM72,0h1v108h-1z"/>
                                 <path fill="#FAF8F4" d="M34,27h40a4,4 0 0 1 4,4v46a4,4 0 0 1 -4,4H34a2,2 0 0 1 -2,-2V29a2,2 0 0 1 2,-2z"/>
@@ -257,7 +267,7 @@
                         <p class="text-white-50 mx-auto mb-4" style="max-width: 540px;">
                             Unduh file instalasi Android (APK) dan uji coba seluruh alur manajemen kelas, presensi 4 digit, hingga ekspor nilai Excel.
                         </p>
-                        <a href="#unduh" class="btn btn-light text-forest btn-lg px-5 rounded-pill fw-bold d-inline-flex align-items-center shadow">
+                        <a href="#unduh" class="btn btn-light text-forest btn-lg px-4 px-sm-5 rounded-pill fw-bold d-inline-flex align-items-center justify-content-center shadow">
                             <svg width="22" height="22" viewBox="0 0 960 960" fill="currentColor" class="me-2" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M480,640L280,440L336,382L440,486L440,160L520,160L520,486L624,382L680,440L480,640ZM240,800Q207,800 183.5,776.5Q160,753 160,720L160,600L240,600L240,720L720,720L720,600L800,600L800,720Q800,753 776.5,776.5Q753,800 720,800L240,800Z"/>
                             </svg>
@@ -269,7 +279,7 @@
         </section>
     </main>
 
-    <footer class="bg-dark-forest text-white-50 py-4">
+    <footer class="bg-dark-forest text-white-50 py-4 text-center text-md-start">
         <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
             <small>&copy; 2026 PraktiKu — Logbook Praktikum Kampus • UAS Pemrograman Mobile</small>
             <a href="#beranda" class="text-white-50 text-decoration-none small">
