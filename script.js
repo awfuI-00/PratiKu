@@ -241,7 +241,7 @@ function renderRoleDetail(roleKey) {
 roleTabs.forEach(btn => btn.addEventListener("click", () => renderRoleDetail(btn.dataset.role)));
 renderRoleDetail("dosen");
 
-// 3. Bento Grid Fitur Utama (2 Sorotan Besar + 6 Kartu Standar)
+// 3. Bento Grid Fitur Utama
 const dataFitur = [
     {
         col: "col-lg-6",
