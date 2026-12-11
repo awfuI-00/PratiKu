@@ -1,0 +1,363 @@
+:root {
+    --forest-primary: #0f5c56;
+    --forest-dark: #0a423e;
+    --forest-subtle: #ddece9;
+    --cream-bg: #faf8f4;
+    --accent-gold: #f59e0b;
+    --text-main: #1b2420;
+    --text-muted: #5a6660;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--text-main);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 72px;
+}
+
+.fw-extrabold {
+    font-weight: 800;
+}
+
+.shadow-xs {
+    box-shadow: 0 2px 8px rgba(15, 92, 86, 0.05);
+}
+
+.bg-cream {
+    background-color: var(--cream-bg) !important;
+}
+
+.bg-cream-nav {
+    background-color: rgba(250, 248, 244, 0.92);
+    backdrop-filter: blur(12px);
+}
+
+.bg-dark-forest {
+    background-color: var(--forest-dark) !important;
+}
+
+.bg-forest-subtle {
+    background-color: var(--forest-subtle) !important;
+}
+
+.bg-forest {
+    background-color: var(--forest-primary) !important;
+}
+
+.bg-gold {
+    background-color: var(--accent-gold) !important;
+}
+
+.text-forest {
+    color: var(--forest-primary) !important;
+}
+
+.text-dark-forest {
+    color: var(--text-main) !important;
+}
+
+.text-muted-forest {
+    color: var(--text-muted) !important;
+}
+
+.eyebrow-label {
+    color: var(--forest-primary);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+/* Animasi Scroll Reveal */
+.reveal-up {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-up.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Hero dengan pola grid tipis */
+.hero-grid-bg {
+    background-color: var(--cream-bg);
+    background-image:
+        linear-gradient(to right, rgba(15, 92, 86, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 92, 86, 0.05) 1px, transparent 1px);
+    background-size: 36px 36px;
+}
+
+.highlight-underline {
+    color: var(--forest-primary);
+    position: relative;
+    display: inline-block;
+}
+
+.highlight-underline::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 4px;
+    width: 100%;
+    height: 10px;
+    background-color: rgba(245, 158, 11, 0.32);
+    z-index: -1;
+    border-radius: 4px;
+}
+
+.stat-card {
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--forest-primary) !important;
+}
+
+.btn-forest {
+    background-color: var(--forest-primary);
+    border-color: var(--forest-primary);
+    color: #ffffff;
+    transition: all 0.2s ease;
+}
+
+.btn-forest:hover {
+    background-color: var(--forest-dark);
+    border-color: var(--forest-dark);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.btn-outline-forest {
+    border-color: #cbd5d0;
+    color: var(--forest-primary);
+    background-color: #ffffff;
+    transition: all 0.2s ease;
+}
+
+.btn-outline-forest:hover {
+    background-color: var(--forest-subtle);
+    border-color: var(--forest-primary);
+    color: var(--forest-dark);
+    transform: translateY(-2px);
+}
+
+/* Mockup HP Interaktif */
+.phone-wrapper {
+    max-width: 325px;
+}
+
+.phone-glow {
+    position: absolute;
+    inset: 15px;
+    background: radial-gradient(circle, rgba(15, 92, 86, 0.28) 0%, transparent 70%);
+    filter: blur(24px);
+    z-index: 0;
+}
+
+.phone-frame {
+    border: 10px solid #1b2420;
+    border-radius: 36px;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.phone-float {
+    animation: phoneFloat 5s ease-in-out infinite;
+}
+
+.phone-float:hover {
+    animation-play-state: paused;
+}
+
+@keyframes phoneFloat {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+}
+
+.phone-notch {
+    width: 90px;
+    height: 14px;
+    background-color: #1b2420;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.phone-screen-body {
+    height: 395px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+.screen-animate {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    animation: screenFadeSlide 0.32s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes screenFadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.985);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.live-dot {
+    width: 7px;
+    height: 7px;
+    background-color: #16a34a;
+    border-radius: 50%;
+    display: inline-block;
+    animation: pulseLive 1.4s infinite;
+}
+
+@keyframes pulseLive {
+    0% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.6); }
+    70% { box-shadow: 0 0 0 6px rgba(22, 163, 74, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
+}
+
+.phone-menu-item {
+    transition: background-color 0.15s ease, transform 0.15s ease;
+    border-radius: 8px;
+}
+
+.phone-menu-item:hover {
+    background-color: var(--cream-bg);
+    transform: translateX(3px);
+}
+
+.score-bar-fill {
+    height: 6px;
+    background-color: var(--forest-primary);
+    border-radius: 99px;
+    animation: growBar 0.65s ease-out forwards;
+}
+
+@keyframes growBar {
+    from { width: 0%; }
+}
+
+.phone-tab {
+    color: var(--text-muted);
+    font-weight: 500;
+    transition: color 0.2s ease, transform 0.15s ease;
+}
+
+.phone-tab:active {
+    transform: scale(0.94);
+}
+
+.phone-tab .tab-pill {
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.phone-tab.active {
+    color: var(--forest-primary);
+    font-weight: 700;
+}
+
+.phone-tab.active .tab-pill {
+    background-color: var(--forest-subtle);
+    transform: scale(1.06);
+}
+
+/* Kartu SDG 4 */
+.sdg-card {
+    background: linear-gradient(135deg, #c5192d 0%, #991b1b 100%);
+}
+
+.sdg-watermark {
+    position: absolute;
+    right: -10px;
+    bottom: -35px;
+    font-size: 11rem;
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.08);
+    line-height: 1;
+    pointer-events: none;
+}
+
+/* Tab Peran */
+.role-tab {
+    color: var(--text-muted);
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.role-tab.active {
+    background-color: var(--forest-primary) !important;
+    color: #ffffff !important;
+}
+
+.role-panel-animate {
+    animation: screenFadeSlide 0.3s ease forwards;
+}
+
+/* Kartu Umum & Bento */
+.app-card {
+    border: 1px solid #e4e7e4;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.app-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--forest-primary);
+    box-shadow: 0 12px 24px rgba(15, 92, 86, 0.08);
+}
+
+.bento-featured {
+    background: linear-gradient(145deg, #0f5c56 0%, #0a423e 100%);
+    color: #ffffff;
+    border: none;
+}
+
+.bento-featured:hover {
+    box-shadow: 0 16px 32px rgba(15, 92, 86, 0.22);
+}
+
+.tech-pill {
+    transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.tech-pill:hover {
+    transform: translateY(-2px);
+    border-color: var(--forest-primary) !important;
+    background-color: var(--forest-subtle) !important;
+}
+
+/* CTA Box & Perbaikan Badge Transparan */
+.cta-box {
+    background: linear-gradient(135deg, var(--forest-dark) 0%, var(--forest-primary) 100%);
+}
+
+.cta-pattern {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 36px 36px;
+    pointer-events: none;
+}
+
+.cta-badge {
+    background-color: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: #ffffff;
+}
